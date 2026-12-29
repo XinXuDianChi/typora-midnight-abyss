@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midnight Abyss — Typora Theme Preview</title>
+<link rel="stylesheet" href="midnight-abyss.css">
+<style>
+  /* Preview-page scaffolding only — not part of the theme. */
+  html, body { margin: 0; padding: 0; }
+  body { padding: 46px 0 72px; }
+  #write { margin: 0 auto; padding: 0 56px; box-sizing: border-box; }
+  .CodeMirror-line { display: block; margin: 0; padding: 0 4px; white-space: pre; font-family: inherit; }
+  .CodeMirror-code { font-family: var(--monospace); }
+  .preview-kicker { font-family: var(--monospace); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: #8a8a8a; margin: 0 0 14px; }
+  .swatches { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 8px; }
+  .swatch { display: flex; align-items: center; gap: 8px; font-family: var(--monospace); font-size: 0.74rem; color: #cccccc; background: #181818; border: 1px solid #2b2b2b; border-radius: 999px; padding: 5px 12px 5px 7px; }
+  .swatch i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+</style>
+</head>
+<body>
+<div id="write">
+  <p class="preview-kicker">Typora Theme · Midnight Abyss</p>
+
+  <h1>Midnight Abyss</h1>
+  <p>Midnight Abyss 是一款为 Typora 打造的深色主题：以 VS Code Dark+ 的炭黑色板为灵感，画布采用中性炭黑 <code>#1f1f1f</code>，比内置 Night 的 <code>#363b40</code> 更深；正文为柔和浅灰 <code>#d4d4d4</code>，六个标题级别分别使用变量蓝、类型青、函数黄、字符串橙、数字绿和转义棕。整体低眩光、层次清晰，适合长时间阅读与写作。</p>
+  <div class="swatches">
+    <span class="swatch"><i style="background:#1f1f1f;border:1px solid #3c3c3c"></i>canvas #1f1f1f</span>
+    <span class="swatch"><i style="background:#9cdcfe"></i>H1 #9cdcfe</span>
+    <span class="swatch"><i style="background:#4ec9b0"></i>H2 #4ec9b0</span>
+    <span class="swatch"><i style="background:#dcdcaa"></i>H3 #dcdcaa</span>
+    <span class="swatch"><i style="background:#ce9178"></i>H4 #ce9178</span>
+    <span class="swatch"><i style="background:#b5cea8"></i>H5 #b5cea8</span>
+    <span class="swatch"><i style="background:#d7ba7d"></i>H6 #d7ba7d</span>
+  </div>
+
+  <h2>标题层级 · Heading Scale</h2>
+  <p>每一级标题对应一种温和、高可读性的语法色，色相彼此可辨，扫读目录时不必依赖字号猜测层级。</p>
+  <h1 style="font-size:1.9rem;margin-top:1.4rem">H1 · 一级标题 — Light Blue</h1>
+  <h2 style="margin-top:1.1rem">H2 · 二级标题 — Teal</h2>
+  <h3>H3 · 三级标题 — Soft Yellow</h3>
+  <h4>H4 · 四级标题 — Terracotta</h4>
+  <h5>H5 · 五级标题 — Sage Green</h5>
+  <h6>H6 · 六级标题 — Tan</h6>
+
+  <h2>正文、链接与强调</h2>
+  <p>正文默认使用柔和的浅灰（<code>#d4d4d4</code>），在 <code>#1f1f1f</code> 上对比度约 11:1。这段示例包含 <strong>加粗强调</strong>、<em>斜体</em>、<a href="#">行内链接</a>、<code>inline code</code>、<kbd>Ctrl</kbd> + <kbd>Shift</kbd>、<mark>荧光标记</mark> 与 <del>删除线</del>，以及上标<sup>1</sup>、下标 H<sub>2</sub>O 等常见排版元素。</p>
+  <p>侧边栏、快速打开、搜索高亮、目录和偏好设置窗口也使用同一套炭黑色板，保持界面统一。</p>
+
+  <h2>引用与提示</h2>
+  <blockquote>
+    <p>“好的深色主题不是把白色换成黑色，而是让文字在恰当的光线下安静地浮起来。”</p>
+    <p>引用块使用中性深灰底和蓝色左边线；嵌套引用换成青色边线，不喧宾夺主。</p>
+    <blockquote>
+      <p>嵌套引用：更浅一级的底色，对应 VS Code 面板的 #2d2d30。</p>
+    </blockquote>
+  </blockquote>
+
+  <h2>列表与任务清单</h2>
+  <ul>
+    <li>画布背景 <code>#1f1f1f</code>，比 Typora 内置 Night 的 <code>#363B40</code> 更深。</li>
+    <li>H1–H6 各有独立色相：浅蓝、青绿、柔黄、陶土橙、鼠尾草绿、棕褐。</li>
+    <li>嵌套列表：
+      <ul>
+        <li>无序列表使用蓝色圆点标记</li>
+        <li>有序列表使用青色数字标记</li>
+      </ul>
+    </li>
+  </ul>
+  <ol>
+    <li>将 <code>midnight-abyss.css</code> 复制到 Typora 的主题文件夹</li>
+    <li>在 Typora 的「主题」菜单中选择 <strong>Midnight Abyss</strong></li>
+    <li>如需调整，可修改样式表顶部的 <code>:root</code> 变量</li>
+  </ol>
+  <ul class="task-list">
+    <li class="md-task-list-item"><input type="checkbox" checked> 获取主题文件</li>
+    <li class="md-task-list-item"><input type="checkbox" checked> 放入 Typora 主题目录</li>
+    <li class="md-task-list-item"><input type="checkbox"> 按自己的阅读习惯微调配色</li>
+  </ul>
+
+  <h2>代码块与语法高亮</h2>
+  <p>代码块使用 <code>#181818</code> 底色（略深于画布，与 VS Code 编辑器一致），配 Dark+ 语法色：关键字蓝、类型青、函数柔黄、字符串橙、数字绿、注释绿。</p>
+  <pre class="md-fences ty-contain-cm modeLoaded" lang="typescript"><div class="CodeMirror cm-s-inner"><div class="CodeMirror-lines"><div class="CodeMirror-code"><pre class="CodeMirror-line"><span class="cm-comment">// Midnight Abyss · VS Code Dark+ 风格的语法配色</span></pre><pre class="CodeMirror-line"><span class="cm-keyword">interface</span> <span class="cm-type">EditorTheme</span> {</pre><pre class="CodeMirror-line">  <span class="cm-property">name</span>: <span class="cm-string">'Midnight Abyss'</span>;</pre><pre class="CodeMirror-line">  <span class="cm-property">background</span>: <span class="cm-string">'#1f1f1f'</span>;</pre><pre class="CodeMirror-line">  <span class="cm-property">accent</span>: <span class="cm-string">'#569cd6'</span>;</pre><pre class="CodeMirror-line">  <span class="cm-property">dark</span>: <span class="cm-atom">true</span>;</pre><pre class="CodeMirror-line">}</pre><pre class="CodeMirror-line"></pre><pre class="CodeMirror-line"><span class="cm-keyword">const</span> <span class="cm-def">theme</span>: <span class="cm-type">EditorTheme</span> <span class="cm-operator">=</span> {</pre><pre class="CodeMirror-line">  <span class="cm-property">name</span>: <span class="cm-string">'Midnight Abyss'</span>,</pre><pre class="CodeMirror-line">  <span class="cm-property">background</span>: <span class="cm-string">'#1f1f1f'</span>,</pre><pre class="CodeMirror-line">  <span class="cm-property">maxLine</span>: <span class="cm-number">80</span>,</pre><pre class="CodeMirror-line">};</pre><pre class="CodeMirror-line"></pre><pre class="CodeMirror-line"><span class="cm-keyword">function</span> <span class="cm-def">applyTheme</span>(<span class="cm-variable">name</span>: <span class="cm-type">string</span>) {</pre><pre class="CodeMirror-line">  <span class="cm-keyword">return</span> <span class="cm-string">`theme: <span class="cm-variable-2">${name}</span>`</span>;</pre><pre class="CodeMirror-line">}</pre></div></div></div></pre>
+
+  <h2>表格</h2>
+  <table>
+    <thead>
+      <tr><th>层级</th><th>色值</th><th>设计角色</th><th>用途</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>H1</strong></td><td><code>#9cdcfe</code></td><td>变量浅蓝</td><td>文档标题</td></tr>
+      <tr><td><strong>H2</strong></td><td><code>#4ec9b0</code></td><td>类型青绿</td><td>章节</td></tr>
+      <tr><td><strong>H3</strong></td><td><code>#dcdcaa</code></td><td>函数柔黄</td><td>小节</td></tr>
+      <tr><td><strong>H4</strong></td><td><code>#ce9178</code></td><td>字符串陶土橙</td><td>条目组</td></tr>
+      <tr><td><strong>H5</strong></td><td><code>#b5cea8</code></td><td>数字鼠尾草绿</td><td>细节</td></tr>
+      <tr><td><strong>H6</strong></td><td><code>#d7ba7d</code></td><td>转义字符棕褐</td><td>附注</td></tr>
+    </tbody>
+  </table>
+
+  <hr>
+
+  <h2>多语言与排版</h2>
+  <p>中文使用微软雅黑 UI 字体回退，英文使用 Segoe UI，代码使用 Cascadia Code / Consolas 等等宽字体栈，全部来自系统字体，无需联网下载。行内中文与英文混排、数字 0123456789 与标点都能保持清晰。</p>
+  <h6>H6 · 备注 / 最小一级标题</h6>
+  <p style="color:#8a8a8a;font-size:0.85rem">Midnight Abyss v2.0.0 · 单文件主题 · 不修改 Typora 内置主题</p>
+</div>
+</body>
+</html>
